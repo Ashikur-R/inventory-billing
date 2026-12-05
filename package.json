@@ -1,0 +1,12 @@
+{
+  "name": "inventory-billing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install && npm --prefix e2e install",
+    "build": "npm --prefix client run build",
+    "start": "cd server && npm start",
+    "test": "npm --prefix server test",
+    "test:e2e": "npm --prefix e2e test"
+  }
+}
