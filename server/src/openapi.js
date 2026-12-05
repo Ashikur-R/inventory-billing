@@ -48,7 +48,7 @@ module.exports = {
     '/invoices': {
       get: op('Billing', 'List invoices', 200),
       post: op('Billing', 'Create an invoice', 201, {
-        requestBody: body(obj({ customerId: int, type: { type: 'string', enum: ['retail', 'wholesale', 'taxExempt'] }, discount: num, items: { type: 'array', items: obj({ productId: int, quantity: int }) } }, ['customerId', 'items']),
+        requestBody: body(obj({ customerId: int, type: { type: 'string', enum: ['retail', 'wholesale', 'taxExempt', 'member'] }, discount: num, items: { type: 'array', items: obj({ productId: int, quantity: int }) } }, ['customerId', 'items']),
           { customerId: 1, type: 'retail', discount: 0, items: [{ productId: 1, quantity: 2 }] }),
         responses: { ...bad, ...missing, 409: { description: 'Not enough stock' } },
       }),
