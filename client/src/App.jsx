@@ -35,7 +35,7 @@ export default function App() {
   return (
     <>
       <header>
-        <strong>Inventory &amp; Billing</strong>
+        <strong>Shop Inventory &amp; Billing</strong>
         <nav>{pages.map((p) => <button key={p.name} id={`nav-${p.name}`} className={p.name === active ? 'active' : ''} onClick={() => setActive(p.name)}>{p.name}</button>)}</nav>
         <span><span id="who">{`${user.username} (${user.role})`}</span> <button id="logout" onClick={logout}>Log out</button></span>
       </header>
